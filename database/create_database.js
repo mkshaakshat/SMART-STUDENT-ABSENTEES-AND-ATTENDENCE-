@@ -1,0 +1,1 @@
+// Create collections script placeholder.
